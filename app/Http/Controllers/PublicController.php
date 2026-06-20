@@ -36,6 +36,7 @@ class PublicController extends Controller
             'nome'        => $request->nome,
             'descrizione' => $request->descrizione,
             'prezzo'      => $request->prezzo,
+            'immagine'    => $request->immagine,
 
         ]);
 

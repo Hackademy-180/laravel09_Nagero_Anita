@@ -29,7 +29,10 @@
 
                             <input name="prezzo" type="text" class="form-control d-flex me-3" id="prezzo">
                         </div>
-
+                        <div class="mb-4">
+                            <label for="immagine" class="form-label">URL Immagine</label>
+                            <input name="immagine" id="immagine" type="text" class="form-control" placeholder="https://...">
+                        </div>
                     </div>
                     <button type="submit" class="btn btn-info">Aggiungi</button>
                 </form>

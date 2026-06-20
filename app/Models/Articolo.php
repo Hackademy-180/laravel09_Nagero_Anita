@@ -14,7 +14,8 @@ class Articolo extends Model
 
     //ATTRIBUTI Assegnabili
     //
-    protected $fillable = ['nome', 'descrizione', 'prezzo'];
+    protected $fillable = ['nome', 'descrizione', 'prezzo', 'immagine'
+];
 
     //Relazioni se necessarie;..
 }
