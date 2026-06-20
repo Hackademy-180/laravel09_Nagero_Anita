@@ -1,0 +1,43 @@
+h1{
+    font-family: "Orbitron", sans-serif;
+}
+
+
+/* corpo- sfondo pagina */
+
+body {
+    background: linear-gradient(yellow, transparent, orange);
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+
+/* footer */
+footer {
+    text-align: center;
+    width: 100%;
+    background: linear-gradient(green, transparent, lime);
+}
+
+.ikons i {
+    font-size: 30px;
+    margin: 0 10px;
+}
+
+.card {
+    border-radius: 5px;
+    height: 290px;
+    width: 300px;
+    box-shadow: 0 4px 6px rgb(161, 154, 154);
+    border: 3px solid skyblue;
+}
+
+.row {
+    gap: 12px 0;}
+
+
+    .btn-costum{
+        height: 80px;
+        width: 270px;
+        border-radius: 10px,30px,80px,130px;
+    }
