@@ -3,9 +3,16 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
-use App\Models\Articolo;
+use App\Models\Article;
+
+
+
+
 
 class PublicController extends Controller
+
+
+
 {
     
     // Mostra la homepage- LISTA
@@ -17,7 +24,7 @@ class PublicController extends Controller
     // Mostra tutti gli articoli
     public function articoli()
     {
-        $articoli = Articolo::all();
+        $articoli = Article::all();
         return view('articoli', compact('articoli'));
     }
 
@@ -28,15 +35,15 @@ class PublicController extends Controller
         return view('crea');
     }
 
-    // Salva il nuovo articolo nel DB
+    // Salva il nuovo Article nel DB
     public function store(Request $request)
     {
-        Articolo::create([
+        Article::create([
 
             'nome'        => $request->nome,
             'descrizione' => $request->descrizione,
             'prezzo'      => $request->prezzo,
-            'immagine'    => $request->immagine,
+            'immagine'    => $request->immagine ?? null,
 
         ]);
 

@@ -37,7 +37,10 @@ footer {
 
 
     .btn-costum{
-        height: 80px;
+        height: 69px;
         width: 270px;
         border-radius: 10px,30px,80px,130px;
+     padding: 0 9px;
     }
+
+  

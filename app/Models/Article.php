@@ -4,12 +4,13 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
-class Articolo extends Model
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+class Article extends Model
 {
 
     // Per i test migrazioni ed i factory(traits utili nei modelli)
     // use HasFactory;
-    //// $fillable indica i campi salvabili con Post::create([...])
+ 
 
 
     //ATTRIBUTI Assegnabili

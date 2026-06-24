@@ -18,8 +18,8 @@
 
 
             <div class="d-flex gap-3 justify-content-center mt-4 btn-costum">
-                <a href="{{ route('articoli') }}" class="btn btn-light btn-lg btn-costum">Vedi Articoli</a>
-                <a href="{{ route('articoli.crea') }}" class="btn btn-info btn-lg btn-costum">+ Aggiungi</a>
+                <a href="{{ route('articoli') }}" class="btn btn-light btn-costum">Vedi Articoli</a>
+                <a href="{{ route('articoli.crea') }}" class="btn btn-info btn-costum">+ Aggiungi</a>
             </div>
         </div>
     </div>

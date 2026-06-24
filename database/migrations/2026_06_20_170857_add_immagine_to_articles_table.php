@@ -11,12 +11,9 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::table('articolos', function (Blueprint $table) {
-            //
-
-
-            $table->string('immagine')->nullable();
-        });
+        Schema::table('articles', function (Blueprint $table) {
+        $table->string('immagine')->nullable();
+      });
     }
 
     /**
