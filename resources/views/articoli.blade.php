@@ -14,7 +14,7 @@
                     <div class="card-body">
 
                         @if ($articolo->immagine)
-                        <img src="{{ $articolo->immagine }}"
+                        <img src="{{ asset('storage/' . $articolo->immagine) }}"
                             class="img-fluid mb-2 w-100"
                             style="max-height: 180px; object-fit: cover; border-radius: 4px;">
                         @endif

@@ -4,7 +4,7 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use App\Models\Article;
-
+use App\Http\Requests\StoreArticleRequest;
 
 
 
@@ -36,8 +36,16 @@ class PublicController extends Controller
     }
 
     // Salva il nuovo Article nel DB
-    public function store(Request $request)
+    public function store(StoreArticleRequest $request)
     {
+
+
+$path = null;
+
+if($request->hasFile('immagine')){
+    $path =$request->file('immagine')->store('images','public');
+}
+
         Article::create([
 
             'nome'        => $request->nome,
