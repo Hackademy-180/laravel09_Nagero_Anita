@@ -22,3 +22,8 @@ Route::get('/articoli/crea', [PublicController::class, 'crea'])->name('articoli.
 // Rotta allo storage; al salvataggio di articoli;
 
 Route::post('/articoli', [PublicController::class, 'store'])->name('articoli.store');
+
+
+// Rotta per eliminar articolo
+
+// Route::delete('/articoli/{article}', [PublicController::class, 'destroy'])->name('articoli.destroy');

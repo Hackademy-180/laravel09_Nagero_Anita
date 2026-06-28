@@ -27,9 +27,9 @@ class StoreArticleRequest extends FormRequest
 
 // creo una richiesta per il form che posso inserire dati; campo immagine compreso;
 [
-        'nome'        => 'required|string|max:255',
-        'descrizione' => 'required|string',
-        'prezzo'      => 'required|numeric|min:0',
+        'nome'        => 'required|min:3',
+        'descrizione' => 'required|required',
+        'prezzo'      => 'required|numeric',
         'immagine'    => 'nullable|image|max:2048',
     ];
 
@@ -37,5 +37,14 @@ class StoreArticleRequest extends FormRequest
 
             //
         
+    }
+
+
+    public function messages(){
+return [
+
+// stringhe possibili ai campi con messaggio
+];
+
     }
 }

@@ -18,7 +18,7 @@ class PublicController extends Controller
     // Mostra la homepage- LISTA
     public function index()
     {
-        return view('home');
+        return view('homepage');
     }
 
     // Mostra tutti gli articoli
@@ -38,23 +38,23 @@ class PublicController extends Controller
     // Salva il nuovo Article nel DB
     public function store(StoreArticleRequest $request)
     {
+        $path = null;
 
-
-$path = null;
-
-if($request->hasFile('immagine')){
-    $path =$request->file('immagine')->store('images','public');
-}
+        if ($request->hasFile('immagine')) {
+            $path = $request->file('immagine')->store('images', 'public');
+        }
 
         Article::create([
-
             'nome'        => $request->nome,
             'descrizione' => $request->descrizione,
             'prezzo'      => $request->prezzo,
-            'immagine'    => $request->immagine ?? null,
-
+            'immagine'    => $path,
         ]);
 
-        return redirect()->route('articoli');
+        return redirect()->route('articoli')->with('success', 'Articolo Inserito! ');
     }
+
+
+
+
 }
