@@ -7,23 +7,20 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 class Article extends Model
 {
+//attributi da salvataggio dati DB; 
+    protected $fillable =
+    [
 
-    // Per i test migrazioni ed i factory(traits utili nei modelli)
-    // use HasFactory;
- 
+'name',
+'description',
+'price',
+'image'
 
 
-    //ATTRIBUTI Assegnabili
-    //
-    protected $fillable = ['nome', 'descrizione', 'prezzo', 'immagine'
-];
 
-    //Relazioni se necessarie;..
+
+    ];
+
 }
 
 
-
-//relazione con migrazioni poichè riempie di dati, le tabelle migrazioni di db
-// Relazioni, Richiesta, chiave esterna ritorna modello singolo,
-// Altro punto focale di laravel struttura; ORM; mappatore di oggetti, tarmite i modelli e relazioni- le richieste (query)
-// MYSQL-> RDBMS -> RELATIONAL DATABASE MANAGEMENTS SYSTEM; GESTORI DI DATABASE; software ci fan creare e modificare i database,

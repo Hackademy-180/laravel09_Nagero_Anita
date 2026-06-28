@@ -20,8 +20,8 @@
                         Dropdown
                     </a>
                     <ul class="dropdown-menu">
-                        <li><a class="dropdown-item" href="{{ route('articoli') }}" class="btn btn-light btn-sm">>Tutti gli articoli</a></li>
-                        <li><a class="dropdown-item" href="{{ route('articoli.crea') }}" class="btn btn-light btn-sm">>Form accessibile/NUOVO POST</a></li>
+                        <li><a class="dropdown-item" href="{{ route('articles') }}" class="btn btn-light btn-sm">>Tutti gli articoli</a></li>
+                        <li><a class="dropdown-item" href="{{ route('articles.create') }}" class="btn btn-light btn-sm">>Form accessibile/NUOVO POST</a></li>
 
                     </ul>
                 </li>

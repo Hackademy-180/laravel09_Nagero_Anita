@@ -11,28 +11,20 @@ use App\Http\Requests\StoreArticleRequest;
 
 class PublicController extends Controller
 
-
-
 {
-    
-    // Mostra la homepage- LISTA
-    public function index()
+ 
+    // Mostra tutti gli articles
+    public function articles()
     {
-        return view('homepage');
-    }
-
-    // Mostra tutti gli articoli
-    public function articoli()
-    {
-        $articoli = Article::all();
-        return view('articoli', compact('articoli'));
+        $articles = Article::all();
+        return view('articles', compact('articles'));
     }
 
 
     // CREAZIONE FORM
-    public function crea()
+    public function create()
     {
-        return view('crea');
+        return view('create');
     }
 
     // Salva il nuovo Article nel DB
@@ -40,18 +32,18 @@ class PublicController extends Controller
     {
         $path = null;
 
-        if ($request->hasFile('immagine')) {
-            $path = $request->file('immagine')->store('images', 'public');
+        if ($request->hasFile('image')) {
+            $path = $request->file('image')->store('images', 'public');
         }
 
         Article::create([
-            'nome'        => $request->nome,
-            'descrizione' => $request->descrizione,
-            'prezzo'      => $request->prezzo,
-            'immagine'    => $path,
+            'name'        => $request->name,
+            'description' => $request->description,
+            'price'      => $request->price,
+            'image'    => $path,
         ]);
 
-        return redirect()->route('articoli')->with('success', 'Articolo Inserito! ');
+        return redirect()->route('articles')->with('success', 'Articolo Inserito! ');
     }
 
 

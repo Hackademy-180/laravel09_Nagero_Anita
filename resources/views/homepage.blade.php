@@ -2,10 +2,6 @@
 
 
 
-    <!-- navbar -->
-
-    <x-navbar />
-    <!-- fine navbar -->
 
     <div class="d-flex justify-content-center align-items-center">
         <div class="text-center">
@@ -18,8 +14,8 @@
 
 
             <div class="d-flex gap-3 justify-content-center mt-4 btn-costum">
-                <a href="{{ route('articoli') }}" class="btn btn-light btn-costum">Vedi Articoli</a>
-                <a href="{{ route('articoli.crea') }}" class="btn btn-info btn-costum">+ Aggiungi</a>
+                <a href="{{ route('articles') }}" class="btn btn-light btn-costum">Vedi Articoli</a>
+                <a href="{{ route('articles.create') }}" class="btn btn-info btn-costum">+ Aggiungi</a>
             </div>
         </div>
     </div>

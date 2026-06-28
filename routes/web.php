@@ -1,7 +1,9 @@
 <?php
 
-use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\HomeController;
 use App\Http\Controllers\PublicController;
+use Illuminate\Support\Facades\Route;
+
 
 
 
@@ -9,21 +11,17 @@ use App\Http\Controllers\PublicController;
 // ROTTE CON CONTROLLER
 // Rotta home
 
-Route::get('/', [PublicController::class, 'index'])->name('home');
+Route::get('/', [HomeController::class, 'index'])->name('home');
 
 // Rotta Articoli
 
-Route::get('/articoli', [PublicController::class, 'articoli'])->name('articoli');
+Route::get('/articles', [PublicController::class, 'articles'])->name('articles');
 
 // Rotta form
 
-Route::get('/articoli/crea', [PublicController::class, 'crea'])->name('articoli.crea');
+Route::get('/articles/create', [PublicController::class, 'create'])->name('articles.create');
 
-// Rotta allo storage; al salvataggio di articoli;
+// Rotta allo storage; al salvataggio di articles;
 
-Route::post('/articoli', [PublicController::class, 'store'])->name('articoli.store');
+Route::post('/articles', [PublicController::class, 'store'])->name('articles.store');
 
-
-// Rotta per eliminar articolo
-
-// Route::delete('/articoli/{article}', [PublicController::class, 'destroy'])->name('articoli.destroy');

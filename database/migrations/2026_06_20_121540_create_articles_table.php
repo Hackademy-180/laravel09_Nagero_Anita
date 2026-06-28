@@ -13,9 +13,9 @@ return new class extends Migration
     {
         Schema::create('articles', function (Blueprint $table) {
             $table->id();
-            $table->string('nome');
-            $table->text('descrizione');
-            $table->decimal('prezzo', 8, 2)->nullable();
+            $table->string('name');
+            $table->text('description');
+            $table->decimal('price', 8, 2)->nullable();
            
             $table->timestamps();
         });
