@@ -27,6 +27,8 @@ class PublicController extends Controller
         return view('create');
     }
 
+
+    // METODO store; immetterà e salverà gli articoli; inducendoli ad un'unica vista index
     // Salva il nuovo Article nel DB
     public function store(StoreArticleRequest $request)
     {
