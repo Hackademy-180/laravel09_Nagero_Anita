@@ -1,12 +1,19 @@
-h1{
+
+
+/* TITOLI */
+
+
+
+h1,h2,h3,h4 , .h1,.h2,.h3,.h4{
+    font-weight: bold;
+    color: red;
     font-family: "Orbitron", sans-serif;
 }
 
 
-/* corpo- sfondo pagina */
-
+/* SFONDO */
 body {
-    background: linear-gradient(yellow, transparent, orange);
+    background-color: rgb(159, 234, 159);
     background-repeat: no-repeat;
     min-height: 100vh;
 }
@@ -19,28 +26,39 @@ footer {
     background: linear-gradient(green, transparent, lime);
 }
 
+/* ikone */
 .ikons i {
     font-size: 30px;
     margin: 0 10px;
 }
 
+
+/* CARD  */
 .card {
     border-radius: 5px;
     height: 290px;
-    width: 300px;
+    width: 18rem;
     box-shadow: 0 4px 6px rgb(161, 154, 154);
     border: 3px solid skyblue;
+    transition: transform 0.25s ease;
+
 }
 
+
+/* GRID PER LE CARD */
 .row {
     gap: 12px 0;}
 
 
+
+    /* BOTTONE  */
     .btn-costum{
+        font-weight: bold;
+        color: burlywood;
         height: 69px;
         width: 270px;
         border-radius: 10px,30px,80px,130px;
-     padding: 0 9px;
+        padding: 0 9px;
     }
 
   

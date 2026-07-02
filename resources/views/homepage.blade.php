@@ -7,7 +7,7 @@
         <div class="text-center">
 
 
-            <h1 class="display-3 text-center fw-bold">Benvenuto nel Blog</h1>
+            <h1 class="display-1 text-center fw-bold">Benvenuto nel Blog</h1>
 
 
             <p class="text-center fs-4">Scopri tutti gli articoli o aggiungine uno nuovo</p>
